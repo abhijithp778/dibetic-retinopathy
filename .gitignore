@@ -1,0 +1,67 @@
+# Environments and dependencies
+venv/
+env/
+ENV/
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Flask
+instance/
+.webassets-cache
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Models
+backend/saved_models/*.pth
+backend/saved_models/*.pt
+
+# Data
+backend/data/
+backend/demo_data/
+*.zip
+*.tar.gz
+
+# Logs
+*.log
+training.log
+
+# Build outputs
+frontend/build/
+
+# Environment variables
+.env
+.env.local
+
+# React
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# OS
+Thumbs.db
+.DS_Store
